@@ -5,7 +5,7 @@ Matão, SP, Brasil • (16) 98178-6112 • delimamateushenriquerodrigues@gmail.c
 
 [GitHub](https://github.com/Mateus642156) • [LinkedIn](https://www.linkedin.com/in/mateus-henrique-de-lima)
 
-📄 **Versão PDF disponível:** [Baixar currículo (PDF)](Currículo Mateus.pdf)
+📄 **Versão PDF disponível:** [Baixar currículo (PDF)](Curr%C3%ADculo%20Mateus.pdf)
 
 ---
 
