@@ -20,6 +20,7 @@ Busco a primeira oportunidade como **Desenvolvedor Front-End Júnior** ou **Esta
 - **Front-end:** HTML5 • CSS3 • JavaScript • React.js • Bootstrap 5
 - **Desenvolvimento:** Design Responsivo • Flexbox • CSS Grid • Manipulação do DOM • LocalStorage • Consumo de API REST • Chart.js
 - **Ferramentas:** Git • GitHub
+- **Ferramentas de IA:** ChatGPT, Muse e Microsoft Copilot
 
 ---
 
